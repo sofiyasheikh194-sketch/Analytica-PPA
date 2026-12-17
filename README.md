@@ -1,7 +1,3 @@
 # Analytica-PPA
 Practice repository for my Pre-Placement Activity (PPA) at SIBM Nagpur.
-<h1 align="center">Car Insurance Risk and Claim Analysis</h1>
-
-<p align="center">
-  <img src="images/DashBoard_SS.png" alt="Car Insurance Risk and Claim Analysis Dashboard" width="100%">
-</p>
+<img src="https://github.com/sofiyasheikh194-sketch/Analytica-PPA/blob/127cff3913ddee651756b9bfb656604e73a836b9/DashBoard_SS_purple.png" alt="Image Description" width="600">
